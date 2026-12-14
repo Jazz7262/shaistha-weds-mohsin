@@ -3,18 +3,20 @@ import "../styles/InvitationQuote.css";
 
 function InvitationQuote() {
     return (
-        <section id="invitation-quote">
-            <div className="bg-image"></div>
-            <div className="inner-content text-shadow">
-                <h1>Welcome to our Big Day</h1>
-                <h3>
-                    We cordially invite you to honour us with your esteemed
+      <section id="invitation-quote">
+        <div className="bg-image"></div>
+        <div className="inner-content text-shadow">
+          <h1>Welcome to our Big Day</h1>
+          <h3>
+            {/* We cordially invite you to honour us with your esteemed
                     presence and blessings with Family and Friends on the
                     auspicous occasion of the Wedding Ceremony of our beloved
-                    Daughter
-                </h3>
-            </div>
-        </section>
+                    Daughter */}
+            We seek your gracious presence, heartful dua and blessings to make
+            this sacred occasion even more special
+          </h3>
+        </div>
+      </section>
     );
 }
 

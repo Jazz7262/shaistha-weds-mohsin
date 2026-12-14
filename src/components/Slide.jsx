@@ -22,7 +22,7 @@ function Slide() {
                         <h4>WE ARE ARRANGING OUR DAUGHTER'S WEDDING</h4>
                         <h1>Save Our Date</h1>
                         <p>
-                            05<sup>th</sup> November, 2023
+                            27<sup>th</sup> December, 2026
                         </p>
                     </div>
                 </div>

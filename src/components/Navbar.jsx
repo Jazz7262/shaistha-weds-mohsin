@@ -60,13 +60,13 @@ function Navbar() {
                     data-aos="slide-right"
                     data-aso-duration="1500"
                 >
-                    SSV
+                    Shaistha
                     <FontAwesomeIcon
                         icon={faHeart}
                         className="icon"
                         size="sm"
                     />
-                    
+                    Mohsin
                 </a>
                 <button
                     className="navbar-toggler"
